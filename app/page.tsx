@@ -64,7 +64,7 @@ const RATING_PRESETS = [
 ];
 
 export default function HomePage() {
-  const [queryMenu, setQueryMenu] = useState("kopi ayam geprek");
+  const [queryMenu, setQueryMenu] = useState("");
   const [maxHarga, setMaxHarga] = useState(25000);
   const [minRating, setMinRating] = useState(4.3);
   const [showFilterBox, setShowFilterBox] = useState(false);
@@ -113,6 +113,7 @@ export default function HomePage() {
     setLoading(true);
     setMode("preferensi");
     setAcuanTempat(null);
+    document.getElementById("hasil-section")?.scrollIntoView({ behavior: "smooth" });
     try {
       const params = new URLSearchParams({
         menu: activeMenu || "kuliner bojonegoro",
@@ -167,7 +168,7 @@ export default function HomePage() {
   useEffect(() => {
     const controller = new AbortController();
     const params = new URLSearchParams({
-      menu: "kopi ayam geprek",
+      menu: "kuliner bojonegoro",
       max_harga: "25000",
       min_rating: "4.3",
       top_n: "6",
@@ -344,7 +345,7 @@ export default function HomePage() {
               fill
               unoptimized
               priority
-              className="object-cover object-center"
+              className="object-contain object-top sm:object-cover sm:object-center"
             />
             <div className="absolute inset-0 bg-black/10" />
           </div>
