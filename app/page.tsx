@@ -278,7 +278,7 @@ export default function HomePage() {
             <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
           </svg>
           <span className="text-neutral-400">/</span>
-          <span className="font-semibold tracking-tight">kuliner@bojonegoro.ai</span>
+          <span className="font-semibold tracking-tight">kulinerbojonegoro</span>
         </div>
 
         <nav className="hidden md:flex items-center gap-4 text-neutral-600">
@@ -345,7 +345,7 @@ export default function HomePage() {
               fill
               unoptimized
               priority
-              className="object-contain object-top sm:object-cover sm:object-center"
+              className="object-cover object-center"
             />
             <div className="absolute inset-0 bg-black/10" />
           </div>
@@ -360,7 +360,7 @@ export default function HomePage() {
                 type="text"
                 value={queryMenu}
                 onChange={(e) => setQueryMenu(e.target.value)}
-                placeholder="Ketik kategori atau menu (misal: kopi, ayam geprek, ikan bakar)..."
+                placeholder="Ketik menu dan kategori yang kamu inginkan"
                 className="w-full text-sm sm:text-base font-medium text-neutral-900 placeholder:text-neutral-400 focus:outline-none"
               />
             </div>
@@ -509,7 +509,7 @@ export default function HomePage() {
           <div>
             <h2 className="text-xl sm:text-2xl font-bold tracking-tight">
               {mode === "preferensi"
-                ? "Top Rekomendasi Cosine Similarity"
+                ? "Top Rekomendasi Kuliner Bojonegoro"
                 : mode === "serupa"
                 ? `Tempat Paling Mirip dengan "${acuanTempat?.nama_kuliner}"`
                 : selectedKategori === "Semua"
@@ -599,7 +599,7 @@ export default function HomePage() {
                     type="text"
                     value={semuaSearch}
                     onChange={(e) => setSemuaSearch(e.target.value)}
-                    placeholder="Contoh: warung kopi, geprek, jalan veteran..."
+                    placeholder="Cari menu atau nama tempat yang kamu inginkan"
                     className="w-full h-10 pl-9 pr-8 rounded-xl bg-white border border-neutral-200 text-xs font-medium text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-neutral-900"
                   />
                   {semuaSearch && (
