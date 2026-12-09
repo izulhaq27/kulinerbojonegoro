@@ -338,7 +338,7 @@ export default function HomePage() {
       {/* 3. FEATURED FLAT-VECTOR BANNER & FLOATING INTERACTIVE SEARCH CARD */}
       <section id="search-banner" className="max-w-6xl mx-auto px-6">
         <div className="relative rounded-[28px] bg-[#F3F2EE] overflow-hidden px-4 sm:px-10 py-14 sm:py-20 min-h-[340px] sm:min-h-[382px] flex flex-col justify-center border border-neutral-200/70">
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
+          <div className="pointer-events-none absolute inset-0 hidden overflow-hidden sm:block">
             <Image
               src="/Ilustrasi%20vektor%20datar%20kuliner%20Bojonegoro%20dengan%20warna%20blok%20cerah.svg"
               alt="Ilustrasi vektor datar kuliner Bojonegoro dengan warna blok cerah"
